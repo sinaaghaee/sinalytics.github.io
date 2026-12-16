@@ -1,9 +1,0 @@
-<aside class="book-card" aria-label="The book mentioned in this post">
-  {% if book.cover %}<img src="{{ book.cover }}" alt="" width="100" height="150" loading="lazy">{% endif %}
-  <div>
-    {% if book.label %}<p class="blog-eyebrow">{{ book.label }}</p>{% endif %}
-    <h2><cite>{{ book.title }}</cite></h2>
-    <p>{{ book.author }}{% if book.edition %} <span aria-hidden="true">&middot;</span> {{ book.edition }}{% endif %}</p>
-    {% if book.url %}<a class="read-post" href="{{ book.url }}">{{ book.link_label or "View book" }} <span aria-hidden="true">&nearr;</span></a>{% endif %}
-  </div>
-</aside>

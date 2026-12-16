@@ -25,7 +25,7 @@ The filename determines the URL: `_posts/my-new-post.md` becomes `/blog/my-new-p
 
 Put images in `assets/blog/`. Use paths beginning with `/assets/` so images work from any post URL. Optional `image` and `image_alt` fields add an index thumbnail.
 
-See `_posts/beautiful-sentences.md` for the optional `book` and `photo` fields. They add a book card and a credited photo below the post without writing HTML. Omit them for ordinary posts.
+See `_posts/beautiful-sentences.md` for the optional `book` and `photo` fields. `book` shows the book's cover at the top of the post; `photo` adds a credited photo at the end. Neither needs HTML. Omit them for ordinary posts.
 
 ## Preview locally
 
@@ -42,7 +42,7 @@ Open the address printed by Eleventy, then visit `/blog.html`. Changes to Markdo
 
 - `_includes/blog-base.njk`: blog navigation, page head, and footer.
 - `_includes/post.njk`: the layout used by every post.
-- `_includes/book-card.njk` and `_includes/post-photo.njk`: optional post components.
+- `_includes/post-photo.njk`: optional credited photo component.
 - `blog.njk`: the automatically generated, paginated blog index.
 - `assets/blog.css`: blog styles.
 

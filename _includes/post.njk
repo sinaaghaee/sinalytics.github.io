@@ -9,8 +9,8 @@ layout: blog-base.njk
     <p class="post-meta">{{ author or site.author }} <span aria-hidden="true">&middot;</span> <time datetime="{{ page.date | isoDate }}">{{ page.date | postDate }}</time> <span aria-hidden="true">&middot;</span> {{ content | readingTime }} min read</p>
   </header>
   <div class="post-body">
+    {% if book and book.cover %}<figure class="post-book"><img src="{{ book.cover }}" alt="Cover of {{ book.title }}{% if book.author %} by {{ book.author }}{% endif %}" width="322" height="500"></figure>{% endif %}
     {{ content | safe }}
-    {% if book %}{% include "book-card.njk" %}{% endif %}
     {% if photo %}{% include "post-photo.njk" %}{% endif %}
   </div>
 </article>

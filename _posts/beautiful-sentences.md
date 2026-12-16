@@ -9,7 +9,6 @@ image_alt: On Writing Well
 book:
   title: On Writing Well
   author: William Zinsser
-  edition: 30th Anniversary Edition
   cover: /assets/blog/on-writing-well.jpg
 photo:
   intro: "P.S. The picture below shows an electronic word processor, the Xerox 6016 Memorywriter."

@@ -1,0 +1,5 @@
+{% if photo.intro %}<p class="postscript">{{ photo.intro }}</p>{% endif %}
+<figure class="post-photo">
+  <img src="{{ photo.src }}" alt="{{ photo.alt }}"{% if photo.width and photo.height %} width="{{ photo.width }}" height="{{ photo.height }}"{% endif %} loading="lazy">
+  {% if photo.source %}<figcaption>{% if photo.credit %}Photo: {{ photo.credit }} / {% endif %}<a href="{{ photo.source }}">{{ photo.source }}</a>{% if photo.license_url %}<br>License: <a href="{{ photo.license_url }}">{{ photo.license_url }}</a>{% endif %}</figcaption>{% endif %}
+</figure>

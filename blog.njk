@@ -1,0 +1,34 @@
+---
+layout: blog-base.njk
+title: Blog
+description: "Personal notes and thoughts by Sina Aghaee."
+pagination:
+  data: collections.posts
+  size: 10
+  reverse: true
+  alias: posts
+permalink: "{% if pagination.pageNumber == 0 %}/blog.html{% else %}/blog/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
+---
+<header class="blog-heading">
+  <h1>Blog</h1>
+  <p class="blog-lead">Personal notes and thoughts.</p>
+</header>
+{% for post in posts %}
+{% set previewImage = post.data.image or post.data.book.cover %}
+<article class="post-preview{% if not previewImage %} post-preview-text{% endif %}">
+  <div>
+    <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+    <a class="read-post" href="{{ post.url }}">Read the post <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  {% if previewImage %}<a href="{{ post.url }}" class="preview-image" aria-label="Read {{ post.data.title }}">
+    <img src="{{ previewImage }}" alt="{{ post.data.image_alt or post.data.book.title or '' }}" loading="lazy">
+  </a>{% endif %}
+</article>
+{% endfor %}
+{% if pagination.pages.length > 1 %}
+<nav class="blog-pagination" aria-label="Blog pages">
+  {% if pagination.href.previous %}<a href="{{ pagination.href.previous }}">&larr; Newer posts</a>{% endif %}
+  <span>Page {{ pagination.pageNumber + 1 }} of {{ pagination.pages.length }}</span>
+  {% if pagination.href.next %}<a href="{{ pagination.href.next }}">Older posts &rarr;</a>{% endif %}
+</nav>
+{% endif %}

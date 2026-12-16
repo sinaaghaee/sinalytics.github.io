@@ -1,0 +1,16 @@
+---
+layout: blog-base.njk
+---
+<article class="blog-post">
+  <header class="post-heading">
+    <a class="back-link" href="/blog.html">&larr; All posts</a>
+    {% if topic %}<p class="blog-eyebrow">{{ topic }}</p>{% endif %}
+    <h1>{{ title }}</h1>
+    <p class="post-meta">{{ author or site.author }} <span aria-hidden="true">&middot;</span> <time datetime="{{ page.date | isoDate }}">{{ page.date | postDate }}</time> <span aria-hidden="true">&middot;</span> {{ content | readingTime }} min read</p>
+  </header>
+  <div class="post-body">
+    {{ content | safe }}
+    {% if book %}{% include "book-card.njk" %}{% endif %}
+    {% if photo %}{% include "post-photo.njk" %}{% endif %}
+  </div>
+</article>

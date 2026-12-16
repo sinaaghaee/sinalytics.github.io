@@ -26,7 +26,7 @@
 .post-body blockquote p { margin-bottom: 20px; }
 .post-body blockquote footer { color: var(--muted); font-family: "Manrope", Arial, sans-serif; font-size: 12px; line-height: 1.8; }
 .book-card { display: flex; align-items: center; gap: 25px; margin: 36px 0; padding: 24px; background: #fbfcf8; border: 1px solid var(--line); border-radius: 5px; }
-.book-card > a { flex: 0 0 88px; }
+.book-card > img { flex: 0 0 88px; }
 .book-card img { display: block; width: 88px; height: auto; box-shadow: 0 5px 12px #202b2717; }
 .book-card .blog-eyebrow { margin-bottom: 5px; }
 .book-card h2 { margin-bottom: 5px; font-size: 21px; }
@@ -48,7 +48,7 @@
   .post-body { font-size: 16px; }
   .post-body blockquote { padding-left: 18px; font-size: 19px; }
   .book-card { gap: 18px; padding: 18px; }
-  .book-card > a { flex-basis: 68px; }
+  .book-card > img { flex-basis: 68px; }
   .book-card img { width: 68px; }
   .book-card h2 { font-size: 19px; }
 }

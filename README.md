@@ -10,7 +10,6 @@ Create `_posts/my-new-post.md`:
 ---
 title: "My new post"
 date: 2026-12-11
-topic: Notes
 excerpt: "A short introduction for the blog index."
 ---
 

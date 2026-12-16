@@ -1,7 +1,6 @@
 ---
 title: "“How Could Such Beautiful Sentences Not Be Perfect?”"
 date: 2026-12-11
-topic: Reading & writing
 description: "A reflection on William Zinsser's On Writing Well, rewriting, and the rise of generative AI, by Sina Aghaee."
 excerpt: "Reading this, I couldn't help but wonder whether the rise of generative AI has made Zinsser's observation relevant well beyond writing."
 image: /assets/blog/on-writing-well.jpg

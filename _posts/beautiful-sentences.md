@@ -6,6 +6,12 @@ description: "A reflection on William Zinsser's On Writing Well, rewriting, and 
 excerpt: "Reading this, I couldn't help but wonder whether the rise of generative AI has made Zinsser's observation relevant well beyond writing."
 image: /assets/blog/on-writing-well.jpg
 image_alt: On Writing Well
+book:
+  title: On Writing Well
+  author: William Zinsser
+  edition: 30th Anniversary Edition
+  cover: /assets/blog/on-writing-well.jpg
+  url: https://www.amazon.com/dp/0060891548
 photo:
   intro: "P.S. The picture below shows an electronic word processor, the Xerox 6016 Memorywriter."
   src: /assets/blog/xerox-6016-memorywriter.jpg

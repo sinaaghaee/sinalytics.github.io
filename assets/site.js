@@ -1,47 +1,7 @@
 (function () {
-  const currentPage = document.body.dataset.page;
-  document.querySelectorAll(".site-nav a").forEach((link) => {
-    const href = link.getAttribute("href");
-    if (!href) {
-      return;
-    }
-    const normalized = href.replace("./", "");
-    const matchesHome = currentPage === "home" && (normalized === "index.html" || normalized === "/");
-    if (normalized === currentPage + ".html" || matchesHome) {
-      link.classList.add("is-active");
-    }
-  });
-
   document.querySelectorAll("[data-year]").forEach((node) => {
     node.textContent = new Date().getFullYear();
   });
-
-  const menuButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".site-nav");
-  if (menuButton && nav) {
-    menuButton.addEventListener("click", function () {
-      const isOpen = nav.classList.toggle("is-open");
-      menuButton.setAttribute("aria-expanded", String(isOpen));
-    });
-  }
-
-  const reveals = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.18 }
-    );
-    reveals.forEach((item) => observer.observe(item));
-  } else {
-    reveals.forEach((item) => item.classList.add("is-visible"));
-  }
 
   document.querySelectorAll("[data-carousel]").forEach((carousel) => {
     const slides = Array.from(carousel.querySelectorAll("[data-slide]"));

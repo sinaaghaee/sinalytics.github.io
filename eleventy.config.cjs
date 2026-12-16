@@ -4,6 +4,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("cv.pdf");
   eleventyConfig.addPassthroughCopy("CNAME");
+  eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("docs/**");
 
@@ -18,7 +19,7 @@ module.exports = function (eleventyConfig) {
   });
   eleventyConfig.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
   eleventyConfig.addGlobalData("site", {
-    title: "Sina Aghaee", author: "Sina Aghaee"
+    title: "Sina Aghaee", author: "Sina Aghaee", url: "https://sinalytics.net"
   });
 
   return {

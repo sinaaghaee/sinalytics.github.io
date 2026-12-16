@@ -26,13 +26,15 @@
 .post-body blockquote p { margin-bottom: 20px; }
 .post-body blockquote footer { color: var(--muted); font-family: "Manrope", Arial, sans-serif; font-size: 12px; line-height: 1.8; }
 .postscript { font-size: 15px; color: var(--muted); }
-.post-book { margin: 0 0 32px; }
-.post-book img { display: block; width: 150px; height: auto; border-radius: 3px; box-shadow: 0 6px 16px #202b2724; }
+.post-book { float: left; margin: 8px 26px 12px 0; }
+.post-book img { display: block; width: 105px; height: auto; border-radius: 3px; box-shadow: 0 6px 16px #202b2724; }
+.post-body blockquote, .post-body figure:not(.post-book) { clear: left; }
 .post-photo { margin: 0; }
 .post-photo > img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .post-photo figcaption { margin-top: 12px; font-size: 11px; line-height: 1.8; color: var(--muted); }
 @media (max-width: 640px) {
-  .post-book img { width: 120px; }
+  .post-book { margin-right: 18px; }
+  .post-book img { width: 84px; }
   .blog-main { padding-top: 32px; }
   .blog-heading { margin-bottom: 28px; }
   .post-preview { grid-template-columns: minmax(0, 1fr) 80px; gap: 20px; align-items: start; padding: 25px 0; }

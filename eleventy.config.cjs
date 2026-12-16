@@ -8,6 +8,20 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("docs/**");
 
+  // Open external links in posts in a new tab, like the rest of the site.
+  eleventyConfig.amendLibrary("md", (md) => {
+    const defaultOpen = md.renderer.rules.link_open ||
+      ((tokens, idx, options, env, self) => self.renderToken(tokens, idx, options));
+    md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+      const href = tokens[idx].attrGet("href") || "";
+      if (/^https?:\/\//.test(href)) {
+        tokens[idx].attrSet("target", "_blank");
+        tokens[idx].attrSet("rel", "noopener");
+      }
+      return defaultOpen(tokens, idx, options, env, self);
+    };
+  });
+
   eleventyConfig.addFilter("readingTime", function (content = "") {
     const words = content.replace(/<[^>]*>/g, " ").trim().split(/\s+/).filter(Boolean).length;
     return Math.max(1, Math.ceil(words / 180));
